@@ -1,0 +1,14 @@
+# Credentials
+.env
+.env.*
+
+# MCP upstream repos
+.claude/tools/x-mcp-upstream/
+.claude/tools/x-mcp/
+
+# Python
+.venv/
+__pycache__/
+
+# OS
+.DS_Store
